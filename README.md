@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there! I'm Sandesh 👋
 
-<!--
-**SandeshLu0923/SandeshLu0923** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 About Me
+- 🎓 **MCA Student** passionate about building scalable web applications.
+- 💻 **Full Stack Developer** specializing in the **MERN** stack.
+- 🚀 Currently focused on:
+  - **Clinic Management System** (Full-stack project)
+  - **Web-based Weather Application** (Real-time data integration)
+- 🌱 Constantly exploring new ways to optimize code with **JavaScript** and **Python**.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- **Frontend:** React.js, HTML5, CSS3, JavaScript
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Languages:** JavaScript (ES6+), Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📬 Connect with Me
+- 💼 [LinkedIn](https://www.linkedin.com)
+- 📧 [Email Me](mailto:sandeshp@amityonline.com)
+
+---
+
+### 📊 My GitHub Stats
+![Sandesh's GitHub stats](https://github-readme-stats.vercel.app)
+![Top Langs](https://github-readme-stats.vercel.app)
