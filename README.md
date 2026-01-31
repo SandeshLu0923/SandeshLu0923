@@ -16,7 +16,7 @@
 
 ### 📬 Connect with Me
 - 💼 [LinkedIn](https://www.linkedin.com)
-- 📧 [Email Me](mailto:sandeshp@amityonline.com)
+- 📧 [Email Me](mailto:sandeshsmshetty9141@gmail.com)
 
 ---
 
